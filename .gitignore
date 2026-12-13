@@ -1,0 +1,12 @@
+# Local secrets & environment variables (NEVER commit credentials)
+.dev.vars
+.env
+.env.*
+
+# Cloudflare Wrangler build & local state
+.wrangler/
+
+# Dependencies & OS metadata
+node_modules/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Inbofy — Disposable Email on Real .com Domains</title>
+  <meta name="description" content="Private temporary email addresses on real .com domains. Copy verification codes in one click, block tracking pixels, and burn your inbox anytime.">
+  <meta name="theme-color" content="#ffffff">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23ff5310'/%3E%3Crect x='6.5' y='9.5' width='19' height='13' rx='2.8' fill='%23ffffff'/%3E%3Cpath d='M7.5 11L16 17.2L24.5 11' stroke='%23ff5310' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css?v=45">
+</head>
+<body>
+  <a class="skip-link" href="#inbox-stage">Skip to inbox</a>
+
+  <!-- Clean Borderless Header (Family.co craft) -->
+  <header class="site-header" id="site-header">
+    <div class="shell header-inner">
+      <div class="header-left">
+        <a class="brand" href="#top" aria-label="Inbofy home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="9" fill="#ff5310"/>
+              <rect x="6.5" y="9.5" width="19" height="13" rx="2.8" fill="#ffffff"/>
+              <path d="M7.8 11.2L16 17.2L24.2 11.2" stroke="#ff5310" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand-name">Inbofy</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#inbox-stage" class="nav-link">Inbox</a>
+          <a href="#domains" class="nav-link">Domains</a>
+          <a href="#how-it-works" class="nav-link">Privacy</a>
+          <a href="#faq" class="nav-link">FAQ</a>
+        </nav>
+      </div>
+
+      <div class="header-right">
+        <button type="button" class="btn-header-key" id="header-access-btn" title="View your Access Code" aria-label="View your Access Code" hidden>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="7.5" cy="15.5" r="5.5"/>
+            <path d="m21 2-9.6 9.6"/>
+            <path d="m15.5 7.5 3 3L22 7l-3-3"/>
+          </svg>
+          <span class="header-key-dot" id="header-access-dot" aria-hidden="true"></span>
+        </button>
+        <button type="button" class="header-pricing-link" id="header-pricing-btn">Pricing</button>
+        <button type="button" class="btn-pro-cta" id="open-pro-btn" title="Inbofy Pro plans" aria-label="Inbofy Pro">
+          <span class="pro-sheen-clip" aria-hidden="true"></span>
+          <svg class="pro-spark-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2l2.6 6.8L21.5 11l-6.9 2.2L12 20l-2.6-6.8L2.5 11l6.9-2.2L12 2z"/>
+          </svg>
+          <span id="open-pro-label">Pro</span>
+          <span class="pro-status-dot" id="open-pro-dot" hidden aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Warm Chalk Tactile Studio Stage -->
+    <section class="stage-section">
+      <div class="shell">
+        <div class="studio-stage">
+          <div class="stage-hero-grid">
+            <div class="stage-copy">
+              <h1 class="stage-title">Your throwaway inbox, on real .com domains.</h1>
+              <p class="stage-lead">
+                Private addresses for signups and codes. No spam, auto-wiped.
+              </p>
+            </div>
+
+            <!-- Hand-Crafted Tactile Postal & Verification Stamp Graphic -->
+            <div class="stage-art" aria-hidden="true">
+              <svg class="postal-art" viewBox="0 0 280 124" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Soft geometric accents -->
+                <circle cx="28" cy="24" r="6" fill="#ffd9c8"/>
+                <circle cx="256" cy="94" r="8" fill="#dbeafe"/>
+                <path d="M244 22L246.4 27.6L252 30L246.4 32.4L244 38L241.6 32.4L236 30L241.6 27.6L244 22Z" fill="#f5c96b"/>
+                <circle cx="48" cy="100" r="4" fill="#a7e3c2"/>
+
+                <!-- Back cream envelope layer -->
+                <g transform="rotate(-6 124 66)">
+                  <rect x="34" y="28" width="156" height="82" rx="16" fill="#ebe6dd"/>
+                </g>
+
+                <!-- Front crisp white paper envelope -->
+                <g filter="url(#envShadow)">
+                  <rect x="44" y="24" width="166" height="86" rx="16" fill="#ffffff"/>
+                  <path d="M54 34L127 76L200 34" stroke="#ebe7e0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M54 100L98 66" stroke="#f3f0ea" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M200 100L156 66" stroke="#f3f0ea" stroke-width="2" stroke-linecap="round"/>
+                  <!-- Vermilion postal seal -->
+                  <circle cx="127" cy="74" r="11" fill="#ff5310"/>
+                  <path d="M122.8 74.2L125.6 77L131.5 71.2" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+
+                <!-- Floating OTP Verification Stamp Ticket -->
+                <g filter="url(#chipShadow)" transform="rotate(4 208 42)">
+                  <rect x="148" y="12" width="114" height="44" rx="12" fill="#171717"/>
+                  <circle cx="163" cy="34" r="4" fill="#34d399"/>
+                  <text x="175" y="39" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">849 201</text>
+                </g>
+
+                <defs>
+                  <filter id="envShadow" x="30" y="16" width="194" height="114" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                    <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#141413" flood-opacity="0.07"/>
+                  </filter>
+                  <filter id="chipShadow" x="136" y="4" width="138" height="68" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                    <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#141413" flood-opacity="0.16"/>
+                  </filter>
+                </defs>
+              </svg>
+            </div>
+          </div>
+
+          <!-- STATE A: Interactive First-Visit Inbox Creator (Edit Name + Pick .com Domain) -->
+          <form class="stage-onboarding" id="stage-onboarding" novalidate>
+            <div class="creator-bar">
+              <div class="creator-composer">
+                <div class="creator-alias-wrap">
+                  <span class="live-indicator" aria-hidden="true"></span>
+                  <div class="creator-input-box">
+                    <input
+                      type="text"
+                      id="onboard-alias-input"
+                      class="creator-alias-input"
+                      value=""
+                      maxlength="28"
+                      autocomplete="off"
+                      autocapitalize="none"
+                      autocorrect="off"
+                      spellcheck="false"
+                      enterkeyhint="go"
+                      aria-label="Type your inbox username"
+                      placeholder=""
+                    >
+                    <span class="creator-ghost-type" id="onboard-ghost-type" aria-hidden="true">
+                      <span class="ghost-text" id="onboard-ghost-text"></span><span class="ghost-caret"></span>
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    class="creator-shuffle-btn"
+                    id="onboard-random-btn"
+                    title="Random username"
+                    aria-label="Generate random username"
+                  >
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="16 3 21 3 21 8"/>
+                      <line x1="4" y1="20" x2="21" y2="3"/>
+                      <polyline points="21 16 21 21 16 21"/>
+                      <line x1="15" y1="15" x2="21" y2="21"/>
+                      <line x1="4" y1="4" x2="9" y2="9"/>
+                    </svg>
+                  </button>
+                </div>
+
+                <span class="creator-divider" aria-hidden="true"></span>
+
+                <button
+                  type="button"
+                  class="creator-domain-btn"
+                  id="onboard-domain-btn"
+                  aria-haspopup="dialog"
+                  title="Choose from 12 .com domains"
+                >
+                  <span class="creator-domain-left">
+                    <span class="creator-at" aria-hidden="true">@</span><span class="creator-domain-name" id="onboard-domain-name">amyio.com</span>
+                  </span>
+                  <span class="creator-domain-right">
+                    <span class="creator-domain-count">12 domains</span>
+                    <svg class="creator-domain-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="6 9 12 15 18 9"/>
+                    </svg>
+                  </span>
+                </button>
+              </div>
+
+              <button type="submit" class="btn-create-inbox" id="create-inbox-btn">
+                <span>Create inbox</span>
+                <svg class="cta-arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                  <polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </button>
+            </div>
+
+            <div class="creator-footer-row">
+              <p class="onboarding-footnote">
+                <span class="live-indicator sm" aria-hidden="true"></span>
+                <span>Auto-generates your Access Code &middot; No signup</span>
+              </p>
+              <button type="button" class="btn-restore-code" id="stage-restore-btn">
+                <svg class="restore-key-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="7.5" cy="15.5" r="5.5"/>
+                  <path d="m21 2-9.6 9.6"/>
+                  <path d="m15.5 7.5 3 3L22 7l-3-3"/>
+                </svg>
+                <span>Already have an access code?</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- STATE B: Floating Crisp Paper Address Bar (Shown when Access Code account is active) -->
+          <div class="address-bar" id="address-bar" aria-label="Active temporary email address" hidden>
+            <button type="button" class="address-display-btn" id="address-click-copy" title="Click to copy address">
+              <span class="live-indicator" aria-hidden="true"></span>
+              <span class="address-value" id="active-address">
+                <span class="addr-local">alex.k</span><span class="addr-domain">@amyio.com</span>
+              </span>
+            </button>
+
+            <div class="address-bar-actions">
+              <button type="button" class="btn-copy-capsule" id="copy-address-btn">
+                <svg class="icon-copy" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <svg class="icon-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                <span id="copy-btn-label">Copy address</span>
+              </button>
+
+              <div class="tool-icons" role="group" aria-label="Address tools">
+                <button type="button" class="btn-cream-tool" id="customize-btn" title="Customize username or domain" aria-label="Customize address">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 20h9"/>
+                    <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                  </svg>
+                  <span class="tool-label">Edit</span>
+                </button>
+                <button type="button" class="btn-cream-tool icon-only" id="random-btn" title="Random address (R)" aria-label="Generate random address">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="16 3 21 3 21 8"/>
+                    <line x1="4" y1="20" x2="21" y2="3"/>
+                    <polyline points="21 16 21 21 16 21"/>
+                    <line x1="15" y1="15" x2="21" y2="21"/>
+                    <line x1="4" y1="4" x2="9" y2="9"/>
+                  </svg>
+                </button>
+                <button type="button" class="btn-cream-tool icon-only" id="qr-btn" title="Scan on phone" aria-label="Show QR code">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="7" height="7" rx="1"/>
+                    <rect x="14" y="3" width="7" height="7" rx="1"/>
+                    <rect x="3" y="14" width="7" height="7" rx="1"/>
+                    <path d="M14 14h3v3h-3z"/>
+                    <path d="M20 14v3h-3"/>
+                    <path d="M14 20h7"/>
+                  </svg>
+                </button>
+                <button type="button" class="btn-cream-tool icon-only danger" id="burn-btn" title="Burn inbox &amp; rotate" aria-label="Burn session">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 6h18"/>
+                    <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/>
+                    <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Clean Stage Footer Row (Key icon in header opens Access Code on demand) -->
+          <div class="stage-footer-row" id="stage-footer-row" hidden>
+            <span class="stage-caption">Auto-wipes when timer ends &middot; Tap the key icon anytime for your Access Code</span>
+
+            <!-- Focused Real-Time Inbox Lifespan Widget -->
+            <div class="lifespan-widget" id="lifespan-widget" data-state="healthy">
+              <button
+                type="button"
+                class="lifespan-status-btn"
+                id="timer-popover-trigger"
+                popovertarget="timer-popover"
+                title="View expiry details &amp; extend options"
+              >
+                <span class="lifespan-ring-wrap" aria-hidden="true">
+                  <svg class="lifespan-ring" width="22" height="22" viewBox="0 0 24 24">
+                    <circle class="ring-track" cx="12" cy="12" r="9.5" fill="none" stroke-width="2.4"/>
+                    <circle class="ring-progress" id="ttl-ring-progress" cx="12" cy="12" r="9.5" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="59.69" stroke-dashoffset="0"/>
+                  </svg>
+                  <span class="ring-pulse-dot"></span>
+                </span>
+                <span class="lifespan-text">
+                  <span class="lifespan-label">Expires in</span>
+                  <span class="lifespan-clock" id="ttl-display">45:00</span>
+                </span>
+              </button>
+
+              <button type="button" class="lifespan-extend-btn" id="extend-ttl-btn" title="Add 15 minutes to this inbox">
+                <span class="extend-sheen-clip" aria-hidden="true"></span>
+                <svg class="extend-plus-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="12" y1="5" x2="12" y2="19"/>
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                </svg>
+                <span class="extend-word">Extend</span>
+                <span class="extend-amount">15m</span>
+                <span class="extend-float-tag" id="extend-float-tag" aria-hidden="true">+15m</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tactile Warm-Chalk Inbox Tray (Shown once an Access Code inbox is active) -->
+    <section class="inbox-section" id="inbox-stage" aria-label="Temporary inbox" hidden>
+      <div class="shell">
+        <div class="inbox-tray">
+          <!-- LIST VIEW -->
+          <div class="inbox-list-view" id="inbox-list-view">
+            <div class="inbox-bar">
+              <div class="inbox-bar-left">
+                <div class="inbox-title-group">
+                  <h2 class="inbox-title">Inbox</h2>
+                  <span class="inbox-live-chip" id="inbox-live-chip" title="Auto-checking for incoming mail">
+                    <span class="inbox-live-dot" aria-hidden="true"></span>
+                    <span id="inbox-live-text">Live</span>
+                  </span>
+                </div>
+
+                <div class="segmented-tabs" role="group" aria-label="Filter messages">
+                  <button type="button" class="seg-tab is-active" data-filter="all" aria-pressed="true">
+                    All <span class="seg-count" id="count-all">3</span>
+                  </button>
+                  <button type="button" class="seg-tab" data-filter="unread" aria-pressed="false">
+                    Unread <span class="seg-count" id="count-unread">2</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="inbox-bar-right">
+                <div class="search-soft">
+                  <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                  </svg>
+                  <input type="search" id="inbox-search" placeholder="Search emails" aria-label="Search inbox" autocapitalize="none" enterkeyhint="search">
+                </div>
+
+                <div class="inbox-actions-group">
+                  <button type="button" class="btn-tray-icon" id="refresh-btn" aria-label="Refresh inbox" title="Check for new mail">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+                      <path d="M3 3v5h5"/>
+                      <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/>
+                      <path d="M16 16h5v5"/>
+                    </svg>
+                  </button>
+
+                  <button type="button" class="btn-tray-sim" id="simulate-btn" title="Try a sample incoming email (T)">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="12" y1="5" x2="12" y2="19"/>
+                      <line x1="5" y1="12" x2="19" y2="12"/>
+                    </svg>
+                    <span>Demo<span class="hide-xs"> mail</span></span>
+                  </button>
+
+                  <button type="button" class="btn-quiet-link" id="clear-inbox-btn">Clear</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Elevated Paper Sheet for Clean Mail Rows -->
+            <div class="mail-sheet" id="mail-sheet">
+              <div class="mail-list" id="message-rows" role="list">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+
+            <div class="inbox-empty" id="inbox-empty" hidden>
+              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <rect x="6" y="11" width="36" height="26" rx="8" fill="#ffffff"/>
+                <path d="M10 17L24 26L38 17" stroke="#d1ccc3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="38" cy="13" r="4.5" fill="#ff5310"/>
+              </svg>
+              <h3 class="empty-title" id="empty-title">Your inbox is quiet</h3>
+              <p class="empty-copy" id="empty-copy">
+                Send a message to <code id="empty-address-code">alex.k@amyio.com</code> and it will show up right here.
+              </p>
+              <button type="button" class="btn-charcoal-sm" id="empty-simulate-btn">
+                Try a demo message
+              </button>
+            </div>
+          </div>
+
+          <!-- FULL-WIDTH SEAMLESS PAPER READER VIEW -->
+          <article class="reader-view" id="reader-view" hidden aria-label="Message content">
+            <div class="reader-bar">
+              <button type="button" class="btn-reader-back" id="reader-back-btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="19" y1="12" x2="5" y2="12"/>
+                  <polyline points="12 19 5 12 12 5"/>
+                </svg>
+                <span>Inbox</span>
+              </button>
+
+              <div class="segmented-tabs" role="tablist" aria-label="Message view">
+                <button type="button" class="seg-tab reader-tab is-active" role="tab" aria-selected="true" data-view="html">Message</button>
+                <button type="button" class="seg-tab reader-tab" role="tab" aria-selected="false" data-view="text">Plain text</button>
+                <button type="button" class="seg-tab reader-tab" role="tab" aria-selected="false" data-view="raw">Raw source</button>
+              </div>
+
+              <div class="reader-tools">
+                <button type="button" class="btn-tray-icon" id="toggle-read-btn" aria-label="Mark unread" title="Mark unread">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
+                </button>
+                <button type="button" class="btn-tray-icon" id="download-eml-btn" aria-label="Download .eml" title="Download .eml">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <polyline points="7 10 12 15 17 10"/>
+                    <line x1="12" y1="15" x2="12" y2="3"/>
+                  </svg>
+                </button>
+                <button type="button" class="btn-tray-icon danger" id="delete-msg-btn" aria-label="Delete message" title="Delete message">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 6h18"/>
+                    <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/>
+                    <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="reader-sheet">
+              <header class="reader-header">
+                <h2 class="reader-subject" id="reader-subject"></h2>
+                <div class="reader-meta-row">
+                  <div class="reader-sender">
+                    <span class="sender-avatar" id="reader-avatar" aria-hidden="true"></span>
+                    <div class="reader-sender-lines">
+                      <div class="reader-from-line">
+                        <strong id="reader-from-name"></strong>
+                        <span class="reader-email" id="reader-from-email"></span>
+                      </div>
+                      <div class="reader-to-line">
+                        To <code id="reader-to"></code> &middot; <span id="reader-time"></span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="reader-auth-meta">
+                    <span class="auth-tag ok" id="reader-spf">SPF pass</span>
+                    <span class="auth-tag ok" id="reader-dkim">DKIM pass</span>
+                    <span class="auth-tag" id="reader-size">4.2 KB</span>
+                  </div>
+                </div>
+              </header>
+
+              <!-- Tactile Keycap OTP Spotlight Banner -->
+              <div class="reader-otp-strip" id="reader-otp-card" hidden>
+                <div class="reader-otp-left">
+                  <span class="otp-strip-label">Verification code</span>
+                  <div class="otp-keycaps" id="reader-otp-value"></div>
+                </div>
+                <button type="button" class="btn-charcoal-md" id="reader-copy-otp-btn">Copy code</button>
+              </div>
+
+              <div class="reader-pane" id="pane-html">
+                <div class="email-html-body" id="email-html-canvas"></div>
+                <p class="sanitizer-note">
+                  Protected view &mdash; tracking pixels, scripts, and risky code were blocked automatically.
+                </p>
+              </div>
+
+              <div class="reader-pane" id="pane-text" hidden>
+                <pre class="plain-view" id="email-text-canvas"></pre>
+              </div>
+
+              <div class="reader-pane" id="pane-raw" hidden>
+                <pre class="raw-view" id="email-raw-canvas"></pre>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clean 12-Domain Directory -->
+    <section class="chapter-section" id="domains">
+      <div class="shell">
+        <div class="chapter-head">
+          <div class="chapter-head-copy">
+            <p class="chapter-eyebrow blue">Clean .com domains</p>
+            <h2 class="chapter-title">Real .com addresses websites trust.</h2>
+            <p class="chapter-desc">
+              Obvious throwaway domains often get blocked at signup. Switch between 6 free .com domains anytime, or unlock 6 private Pro domains kept fresh and low-traffic.
+            </p>
+          </div>
+
+          <div class="underline-tabs" role="group" aria-label="Filter domains">
+            <button type="button" class="underline-tab pool-filter-btn is-active" data-pool-filter="all" aria-pressed="true">All 12</button>
+            <button type="button" class="underline-tab pool-filter-btn" data-pool-filter="active" aria-pressed="false">Free 6</button>
+            <button type="button" class="underline-tab pool-filter-btn" data-pool-filter="reserve" aria-pressed="false">Pro 6</button>
+          </div>
+        </div>
+
+        <div class="domain-mosaic" id="domain-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Tactile Privacy & Speed Highlights -->
+    <section class="chapter-section warm-band" id="how-it-works">
+      <div class="shell">
+        <div class="chapter-head-stack">
+          <p class="chapter-eyebrow orange">How it works</p>
+          <h2 class="chapter-title">Built to get out of your way.</h2>
+        </div>
+
+        <div class="fragments-grid">
+          <!-- Fragment 1: Instant Arrival Card -->
+          <article class="fragment-item">
+            <div class="fragment-stage" aria-hidden="true">
+              <div class="ui-frag-card">
+                <div class="frag-top">
+                  <span class="frag-dot-orange"></span>
+                  <span class="frag-sender">GitHub</span>
+                  <span class="frag-time">Just now</span>
+                </div>
+                <div class="frag-otp-row">
+                  <span class="frag-msg-subject">Verify your sign-in</span>
+                  <span class="frag-copy-pill">Open</span>
+                </div>
+              </div>
+            </div>
+            <h3 class="fragment-title">Instant inbox, zero waiting</h3>
+            <p class="fragment-copy">Signups, confirmation links, receipts, and security codes arrive in seconds &mdash; tap any message to open it safely.</p>
+          </article>
+
+          <!-- Fragment 2: Floating Privacy Shield -->
+          <article class="fragment-item">
+            <div class="fragment-stage" aria-hidden="true">
+              <div class="ui-frag-stack">
+                <div class="ui-frag-pill blocked">
+                  <span class="frag-strike">Spy pixels &middot; hidden scripts</span>
+                </div>
+                <div class="ui-frag-pill clean">
+                  <span class="frag-check"></span>
+                  <span>Safe message ready</span>
+                </div>
+              </div>
+            </div>
+            <h3 class="fragment-title">Zero trackers or spy pixels</h3>
+            <p class="fragment-copy">Every message is cleaned automatically before you see it &mdash; no hidden tracking images, pop-ups, or risky code.</p>
+          </article>
+
+          <!-- Fragment 3: Auto-Burn Timer -->
+          <article class="fragment-item">
+            <div class="fragment-stage" aria-hidden="true">
+              <div class="ui-frag-card">
+                <div class="frag-route">
+                  <span class="frag-node">45:00 timer</span>
+                  <span class="frag-arrow">&rarr;</span>
+                  <span class="frag-node dark">Auto-wipe</span>
+                </div>
+                <div class="frag-config-line">
+                  <span>Zero data kept</span>
+                  <span class="frag-ttl">1-tap burn</span>
+                </div>
+              </div>
+            </div>
+            <h3 class="fragment-title">Vanishes when you&rsquo;re done</h3>
+            <p class="fragment-copy">Every inbox expires automatically after 45 minutes &mdash; extend it when you need more time, or burn it in one tap.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial FAQ -->
+    <section class="chapter-section" id="faq">
+      <div class="shell">
+        <div class="faq-layout">
+          <div class="faq-intro">
+            <p class="chapter-eyebrow sage">Questions</p>
+            <h2 class="chapter-title">Good to know.</h2>
+            <p class="chapter-desc">
+              Everything you need to know about temporary addresses, privacy, and keeping your real inbox spam-free.
+            </p>
+          </div>
+
+          <div class="faq-rows">
+            <details class="faq-row" open>
+              <summary class="faq-q">Why does Inbofy use real .com domains?</summary>
+              <p class="faq-a">
+                Many apps and websites reject obvious throwaway domains during signup. Inbofy uses short, everyday .com addresses &mdash; with 6 free domains and 6 low-traffic private Pro domains &mdash; so your verification emails arrive reliably.
+              </p>
+            </details>
+
+            <details class="faq-row">
+              <summary class="faq-q">How long does my temporary inbox last?</summary>
+              <p class="faq-a">
+                Every free session starts with 45 minutes. Click <strong>+ Extend 15m</strong> anytime to add up to 3 hours for free, upgrade to Pro for 24-hour sticky inboxes, or tap the trash icon to wipe everything immediately.
+              </p>
+            </details>
+
+            <details class="faq-row">
+              <summary class="faq-q">Is it safe to open unknown emails here?</summary>
+              <p class="faq-a">
+                Yes. Inbofy automatically blocks tracking pixels, scripts, and hidden beacons before displaying any message. You can also switch to plain text view or download a copy anytime.
+              </p>
+            </details>
+
+            <details class="faq-row">
+              <summary class="faq-q">How does the Access Code account work?</summary>
+              <p class="faq-a">
+                When you create an inbox, Inbofy generates a private key like <code>INBOFY-fSXKx6D9og</code> &mdash; no email, password, or personal details required. Your inbox, domains, and any Pro subscription stay linked to that code, so entering it on another phone or browser brings you straight back into your account.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Clean Responsive Footer -->
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-brand-col">
+        <a class="brand" href="#top" aria-label="Inbofy home">
+          <span class="brand-mark small" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="9" fill="#ff5310"/>
+              <rect x="6.5" y="9.5" width="19" height="13" rx="2.8" fill="#ffffff"/>
+              <path d="M7.8 11.2L16 17.2L24.2 11.2" stroke="#ff5310" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand-name small">Inbofy</span>
+        </a>
+        <p class="footer-tagline">Private temporary email on real .com domains.</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#inbox-stage">Inbox</a>
+        <a href="#domains">Domains</a>
+        <a href="#how-it-works">Privacy</a>
+        <a href="#faq">FAQ</a>
+        <button type="button" class="footer-link-btn" id="footer-pricing-btn">Pricing</button>
+      </nav>
+
+      <div class="footer-bottom">
+        <span class="footer-copy">&copy; 2026 Inbofy. All rights reserved.</span>
+        <span class="footer-note">No signups &middot; Auto-expiring inboxes</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native Viewport-Aware Popover: Real-Time Inbox Lifespan Controls -->
+  <div id="timer-popover" class="timer-popover" popover="auto" aria-label="Inbox duration controls">
+    <div class="timer-pop-head">
+      <div>
+        <span class="timer-pop-eyebrow">Inbox lifespan</span>
+        <strong class="timer-pop-clock" id="timer-pop-clock">45:00</strong>
+      </div>
+      <span class="timer-pop-until" id="timer-pop-until">Until 3:40 PM</span>
+    </div>
+    <div class="timer-pop-bar-track" aria-hidden="true">
+      <div class="timer-pop-bar-fill" id="timer-pop-bar"></div>
+    </div>
+    <p class="timer-pop-desc">
+      Emails stay active until the timer hits zero, then auto-wipe. Add time anytime below:
+    </p>
+    <div class="timer-pop-boosts" role="group" aria-label="Add time">
+      <button type="button" class="timer-boost-btn" data-add-mins="15">+15 min</button>
+      <button type="button" class="timer-boost-btn" data-add-mins="30">+30 min</button>
+      <button type="button" class="timer-boost-btn" data-add-mins="60">+1 hour</button>
+    </div>
+    <button type="button" class="timer-pro-boost" id="timer-pro-boost-btn">
+      <span>+24 hours sticky inbox</span>
+      <span class="mini-pro-tag" id="timer-pro-badge">PRO</span>
+    </button>
+  </div>
+
+  <!-- Native Modal Dialog 1: Customize Address (Seamless 2-Step In-Modal Picker) -->
+  <dialog id="customize-dialog" class="modal-dialog" closedby="any" aria-labelledby="customize-dialog-title">
+    <!-- STEP 1: Edit Username & Selected Domain -->
+    <form method="dialog" id="customize-form" class="dialog-panel">
+      <div class="dialog-header">
+        <div>
+          <h1 id="customize-dialog-title" class="dialog-title">Edit address</h1>
+          <p class="dialog-sub">Pick a custom username and choose from 12 clean .com domains.</p>
+        </div>
+        <button type="submit" value="cancel" class="dialog-close" aria-label="Close">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="dialog-body">
+        <div class="dialog-preview" id="custom-preview">alex.k@amyio.com</div>
+
+        <div class="field-group">
+          <label for="custom-alias-input" class="field-label">Username</label>
+          <input
+            type="text"
+            id="custom-alias-input"
+            class="field-input"
+            maxlength="28"
+            autocomplete="off"
+            autocapitalize="none"
+            autocorrect="off"
+            spellcheck="false"
+            inputmode="email"
+            enterkeyhint="done"
+            placeholder="alex.dev"
+          >
+        </div>
+
+        <div class="field-group">
+          <span class="field-label" id="custom-domain-label">Domain</span>
+          <button type="button" id="custom-domain-trigger" class="domain-trigger-btn" aria-labelledby="custom-domain-label custom-domain-trigger-name" aria-haspopup="listbox">
+            <span class="dom-opt-row">
+              <span class="dom-opt-dot active" id="custom-domain-trigger-dot" aria-hidden="true"></span>
+              <span class="dom-opt-name" id="custom-domain-trigger-name">amyio.com</span>
+              <span class="dom-opt-meta" id="custom-domain-trigger-meta">Startup</span>
+            </span>
+            <svg class="domain-trigger-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="quick-alias-chips" aria-label="Suggestions">
+          <button type="button" class="alias-chip" data-alias="alex.dev">alex.dev</button>
+          <button type="button" class="alias-chip" data-alias="maya.hq">maya.hq</button>
+          <button type="button" class="alias-chip" data-alias="sam.ops">sam.ops</button>
+        </div>
+      </div>
+
+      <div class="dialog-footer">
+        <button type="submit" value="cancel" class="btn-cream-md">Cancel</button>
+        <button type="submit" value="apply" class="btn-charcoal-md">Save address</button>
+      </div>
+    </form>
+
+    <!-- STEP 2: In-Modal Domain Picker Sheet (Zero Floating Box Overflow!) -->
+    <div id="customize-domain-view" class="dialog-panel domain-picker-panel" hidden>
+      <div class="dialog-header domain-picker-header">
+        <div class="domain-picker-title-row">
+          <button type="button" class="dialog-back-btn" id="domain-picker-back-btn" aria-label="Back to edit address">
+            <svg class="dialog-back-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14.5 6.5L9 12l5.5 5.5"/>
+            </svg>
+          </button>
+          <h2 class="dialog-title domain-picker-title">Choose domain</h2>
+        </div>
+        <button type="button" class="dialog-close" id="domain-picker-close-btn" aria-label="Close">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="domain-picker-filter-bar">
+        <div class="segmented-tabs domain-picker-tabs" role="group" aria-label="Filter domains">
+          <button type="button" class="seg-tab domain-picker-tab is-active" data-dp-filter="all" aria-pressed="true">All 12</button>
+          <button type="button" class="seg-tab domain-picker-tab" data-dp-filter="active" aria-pressed="false">Free 6</button>
+          <button type="button" class="seg-tab domain-picker-tab" data-dp-filter="reserve" aria-pressed="false">Pro 6</button>
+        </div>
+      </div>
+
+      <div class="dialog-body domain-picker-body" id="domain-picker-list" role="listbox" aria-label="Available domains">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Native Modal Dialog 2: Mobile QR Handoff -->
+  <dialog id="qr-dialog" class="modal-dialog" closedby="any" aria-labelledby="qr-dialog-title">
+    <form method="dialog" class="dialog-panel">
+      <div class="dialog-header">
+        <div>
+          <h1 id="qr-dialog-title" class="dialog-title">Scan on mobile</h1>
+          <p class="dialog-sub">Point your phone camera to grab this address.</p>
+        </div>
+        <button type="submit" value="cancel" class="dialog-close" aria-label="Close">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="dialog-body qr-body">
+        <div class="qr-stage" id="qr-container"></div>
+        <div class="qr-address-text" id="qr-address-label">alex.k@amyio.com</div>
+      </div>
+
+      <div class="dialog-footer">
+        <button type="button" class="btn-cream-md" id="qr-copy-btn">Copy address</button>
+        <button type="submit" value="close" class="btn-charcoal-md" autofocus>Done</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Native Modal Dialog 3: Burn Session Confirmation -->
+  <dialog id="burn-dialog" class="modal-dialog" closedby="any" aria-labelledby="burn-dialog-title">
+    <form method="dialog" class="dialog-panel">
+      <div class="dialog-header">
+        <div>
+          <h1 id="burn-dialog-title" class="dialog-title">Burn this inbox?</h1>
+          <p class="dialog-sub">Clears all messages and gives you a fresh .com address right away.</p>
+        </div>
+        <button type="submit" value="cancel" class="dialog-close" aria-label="Close">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="dialog-body">
+        <p class="burn-note">
+          Messages sent to <strong id="burn-target-address">alex.k@amyio.com</strong> will be wiped from this session.
+        </p>
+      </div>
+
+      <div class="dialog-footer">
+        <button type="submit" value="cancel" class="btn-cream-md" autofocus>Keep inbox</button>
+        <button type="submit" value="confirm" class="btn-danger-md">Burn &amp; rotate</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Native Modal Dialog 4: Inbofy Pro Subscription & Official bKash Checkout -->
+  <dialog id="pro-dialog" class="modal-dialog modal-pro" closedby="any" aria-labelledby="pro-dialog-title">
+    <div class="pro-panel" tabindex="-1" autofocus>
+      <div class="pro-header">
+        <div class="pro-header-left">
+          <button type="button" class="dialog-back-btn" id="pro-back-plans-btn" aria-label="Back to plans" hidden>
+            <svg class="dialog-back-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14.5 6.5L9 12l5.5 5.5"/>
+            </svg>
+          </button>
+          <div>
+            <h1 id="pro-dialog-title" class="dialog-title">Inbofy Pro</h1>
+            <p class="dialog-sub" id="pro-dialog-sub">Private low-traffic .com domains and 24-hour sticky inboxes.</p>
+          </div>
+        </div>
+        <button type="button" class="dialog-close" id="pro-close-btn" aria-label="Close">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="pro-scroll-area" id="pro-scroll-area">
+        <!-- STEP 1: Free vs Pro Plan Comparison -->
+        <div class="pro-view" id="pro-plans-view">
+          <div class="billing-bar">
+            <div class="segmented-tabs" role="group" aria-label="Billing interval">
+              <button type="button" class="seg-tab billing-tab is-active" data-billing="yearly" aria-pressed="true">
+                Yearly <span class="save-badge">-33%</span>
+              </button>
+              <button type="button" class="seg-tab billing-tab" data-billing="monthly" aria-pressed="false">
+                Monthly
+              </button>
+            </div>
+            <span class="billing-guarantee">
+              <svg class="bkash-mini-bird" width="16" height="15" viewBox="246 9 225 213" fill="none" aria-hidden="true">
+                <path d="M327.99 110.75l12.99 58.4 85.01-43.04z" fill="#d12053"/>
+                <path d="M352.16 23.48L328 110.76l98.01 15.35z" fill="#e2136e"/>
+                <path d="M248.31 10.7l101.38 12.11-23.97 86.76z" fill="#d12053"/>
+                <path d="M247.52 27.76h11.29l31.67 40.5z" fill="#9e1638"/>
+                <path d="M428.69 125.55l-29.46-40.77 47.66-8.53z" fill="#d12053"/>
+                <path d="M423.77 137.5l3.04-9.07-74.39 37.74z" fill="#e2136e"/>
+                <path d="M325.91 113.05l15.52 69.77-46.06 37.46z" fill="#9e1638"/>
+                <path d="M442.25 96.97l27.05-.46-19.55-19.89z" fill="#e2136e"/>
+              </svg>
+              <span>bKash supported &middot; Instant unlock</span>
+            </span>
+          </div>
+
+          <div class="plans-carousel" role="region" aria-roledescription="carousel" aria-label="Inbofy plans">
+            <div class="plans-grid" id="plans-track" tabindex="0" role="group" aria-label="Plan slides">
+              <!-- Free Plan (Slide 1 on mobile, left column on desktop) -->
+              <div class="plan-card plan-free" role="group" aria-roledescription="slide" aria-label="1 of 2" data-plan-name="Free">
+                <div class="plan-top">
+                  <span class="plan-name">Free</span>
+                </div>
+                <div class="plan-price-row">
+                  <strong class="plan-price">&#2547;0</strong>
+                  <span class="plan-cadence">forever</span>
+                </div>
+                <p class="plan-tagline">For quick one-off signups and verification codes.</p>
+                <ul class="plan-perks">
+                  <li>6 free .com domains</li>
+                  <li>45-min lifespan (+15m free boosts up to 3h)</li>
+                  <li>Clean reader with 1-click code copy</li>
+                  <li>Automatic tracker &amp; spy-pixel blocking</li>
+                </ul>
+                <div class="plan-active-status plan-btn-full" aria-label="Your current plan">
+                  Your current plan
+                </div>
+              </div>
+
+              <!-- Pro Plan (Slide 2 on mobile, right column on desktop) -->
+              <div class="plan-card plan-pro" role="group" aria-roledescription="slide" aria-label="2 of 2" data-plan-name="Pro">
+                <div class="plan-top">
+                  <span class="plan-name">Pro</span>
+                  <span class="plan-popular-pill">Best value</span>
+                </div>
+                <div class="plan-price-row">
+                  <strong class="plan-price" id="pro-price-amount">&#2547;67</strong>
+                  <span class="plan-cadence" id="pro-price-cadence">/ mo &middot; &#2547;799 billed yearly</span>
+                </div>
+                <p class="plan-tagline">Clean private domains that websites never blocklist.</p>
+                <ul class="plan-perks">
+                  <li><strong>All 12 .com domains</strong> (unlocks 6 private Pro domains)</li>
+                  <li><strong>24-hour sticky inboxes</strong> &amp; unlimited history</li>
+                  <li>Connect your own custom .com domain</li>
+                  <li>Up to 10 parallel active addresses</li>
+                  <li>Priority instant mail delivery</li>
+                </ul>
+                <button type="button" class="btn-pro-white plan-btn-full" id="pro-go-checkout-btn">
+                  Upgrade to Pro
+                </button>
+              </div>
+            </div>
+
+            <p class="sr-only" id="plans-carousel-status" role="status" aria-live="polite"></p>
+
+            <div class="plans-carousel-nav" aria-label="Switch plans">
+              <button type="button" class="plan-slide-arrow" id="plan-prev-btn" aria-label="Previous plan" disabled>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 18 9 12 15 6"/>
+                </svg>
+              </button>
+
+              <nav class="plan-slide-markers" aria-label="Choose a plan">
+                <button type="button" class="plan-marker-btn" data-slide-index="0" aria-current="true">
+                  <span class="plan-marker-dot" aria-hidden="true"></span>
+                  <span>Free</span>
+                </button>
+                <button type="button" class="plan-marker-btn" data-slide-index="1">
+                  <span class="plan-marker-dot" aria-hidden="true"></span>
+                  <span>Pro</span>
+                </button>
+              </nav>
+
+              <button type="button" class="plan-slide-arrow" id="plan-next-btn" aria-label="Next plan">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 2: Sculpted bKash Checkout Sheet -->
+        <div class="pro-view bkash-checkout-view" id="pro-checkout-view" hidden>
+          <!-- Unified Order & Cycle Card -->
+          <div class="bkash-order-card">
+            <div class="bkash-order-top">
+              <div class="bkash-order-plan">
+                <strong class="bkash-order-title" id="checkout-plan-label">Inbofy Pro</strong>
+                <div class="bkash-cycle-pills" role="group" aria-label="Change billing cycle">
+                  <button type="button" class="bkash-cycle-pill billing-tab is-active" data-billing="yearly" aria-pressed="true">Yearly (-33%)</button>
+                  <button type="button" class="bkash-cycle-pill billing-tab" data-billing="monthly" aria-pressed="false">Monthly</button>
+                </div>
+              </div>
+              <div class="bkash-order-amount">
+                <strong class="bkash-total-price" id="checkout-total">&#2547;799</strong>
+                <span class="bkash-total-period" id="checkout-period">per year</span>
+              </div>
+            </div>
+
+            <div class="bkash-order-meta">
+              <div class="bkash-meta-row">
+                <span class="bkash-meta-key">Includes</span>
+                <span class="bkash-meta-val">12 .com domains &middot; 24h inbox</span>
+              </div>
+              <div class="bkash-meta-row">
+                <span class="bkash-meta-key">Account key</span>
+                <span class="bkash-meta-val mono" id="checkout-access-code">Auto-created on payment</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Official bKash Payment Method Card -->
+          <div class="bkash-method-section">
+            <div class="bkash-section-head">
+              <span class="bkash-section-label">Payment method</span>
+              <span class="bkash-bd-tag">Bangladesh &middot; BDT</span>
+            </div>
+
+            <div class="bkash-method-card" aria-label="bKash selected">
+              <div class="bkash-logo-tile" aria-hidden="true">
+                <!-- Authentic Official bKash Origami Bird Vector -->
+                <svg class="bkash-bird-official" width="32" height="30" viewBox="246 9 225 213" fill="none">
+                  <path d="M327.99 110.75l12.99 58.4 85.01-43.04z" fill="#d12053"/>
+                  <path d="M352.16 23.48L328 110.76l98.01 15.35z" fill="#e2136e"/>
+                  <path d="M248.31 10.7l101.38 12.11-23.97 86.76z" fill="#d12053"/>
+                  <path d="M247.52 27.76h11.29l31.67 40.5z" fill="#9e1638"/>
+                  <path d="M428.69 125.55l-29.46-40.77 47.66-8.53z" fill="#d12053"/>
+                  <path d="M423.77 137.5l3.04-9.07-74.39 37.74z" fill="#e2136e"/>
+                  <path d="M325.91 113.05l15.52 69.77-46.06 37.46z" fill="#9e1638"/>
+                  <path d="M442.25 96.97l27.05-.46-19.55-19.89z" fill="#e2136e"/>
+                </svg>
+              </div>
+              <div class="bkash-method-copy">
+                <span class="bkash-brand-word">bKash</span>
+                <span class="bkash-method-sub">Pay with bKash</span>
+              </div>
+              <span class="bkash-selected-check" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+
+          <div class="bkash-status-banner" id="bkash-checkout-status" role="alert" hidden></div>
+
+          <div class="bkash-checkout-actions">
+            <button type="button" class="btn-bkash-cta btn-bkash-pay-lg" id="pro-bkash-pay-btn">
+              <span class="bkash-btn-spinner" id="bkash-btn-spinner" hidden aria-hidden="true"></span>
+              <svg class="bkash-btn-bird" id="bkash-btn-bird" width="23" height="21" viewBox="246 9 225 213" fill="none" aria-hidden="true">
+                <path d="M327.99 110.75l12.99 58.4 85.01-43.04z" fill="#ffffff" fill-opacity="0.86"/>
+                <path d="M352.16 23.48L328 110.76l98.01 15.35z" fill="#ffffff"/>
+                <path d="M248.31 10.7l101.38 12.11-23.97 86.76z" fill="#ffffff" fill-opacity="0.88"/>
+                <path d="M247.52 27.76h11.29l31.67 40.5z" fill="#ffffff" fill-opacity="0.65"/>
+                <path d="M428.69 125.55l-29.46-40.77 47.66-8.53z" fill="#ffffff" fill-opacity="0.85"/>
+                <path d="M423.77 137.5l3.04-9.07-74.39 37.74z" fill="#ffffff"/>
+                <path d="M325.91 113.05l15.52 69.77-46.06 37.46z" fill="#ffffff" fill-opacity="0.68"/>
+                <path d="M442.25 96.97l27.05-.46-19.55-19.89z" fill="#ffffff"/>
+              </svg>
+              <span id="pro-bkash-pay-label">Pay now</span>
+            </button>
+
+            <p class="bkash-trust-line">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+              <span>Secured by bKash &middot; Instant unlock</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- STEP 3: Active Pro Management View -->
+        <div class="pro-view" id="pro-active-view" hidden>
+          <div class="pro-active-card">
+            <div class="pro-active-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2l2.6 6.8L21.5 11l-6.9 2.2L12 20l-2.6-6.8L2.5 11l6.9-2.2L12 2z"/>
+              </svg>
+              <span>Inbofy Pro Active</span>
+            </div>
+            <p class="pro-active-meta" id="pro-active-meta">Yearly plan &middot; Linked to INBOFY-fSXKx6D9og</p>
+            <ul class="plan-perks active-perks">
+              <li>All 6 private Pro .com domains unlocked</li>
+              <li>24-hour sticky inbox timer enabled</li>
+              <li>Use your Access Code to sync Pro on any device</li>
+            </ul>
+          </div>
+
+          <div class="pro-active-actions">
+            <button type="button" class="btn-cream-md" id="pro-downgrade-btn">Switch back to Free</button>
+            <button type="button" class="btn-charcoal-md" id="pro-view-key-btn">View access code</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Native Modal Dialog 5: Anonymous Access Code Account & Restore -->
+  <dialog id="access-dialog" class="modal-dialog modal-access" closedby="any" aria-labelledby="access-dialog-title">
+    <!-- VIEW 1: Manage / Save Active Access Code -->
+    <div id="access-manage-view" class="dialog-panel">
+      <div class="dialog-header">
+        <div>
+          <h1 id="access-dialog-title" class="dialog-title">Your access code</h1>
+          <p class="dialog-sub" id="access-manage-sub">Save this key to reopen your inbox and Pro plan on any device.</p>
+        </div>
+        <button type="button" class="dialog-close" id="access-close-btn" aria-label="Close">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="dialog-body">
+        <div class="access-key-card">
+          <div class="access-key-top">
+            <span class="access-key-eyebrow">Anonymous account key</span>
+            <span class="access-plan-badge" id="access-plan-badge">Free</span>
+          </div>
+          <div class="access-key-value" id="access-key-display">INBOFY-fSXKx6D9og</div>
+          <div class="access-key-actions">
+            <button type="button" class="btn-charcoal-md access-btn-grow" id="access-copy-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              <span id="access-copy-label">Copy code</span>
+            </button>
+            <button type="button" class="btn-cream-md" id="access-download-btn" title="Save code as .txt backup">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Save .txt</span>
+            </button>
+          </div>
+        </div>
+
+        <ul class="access-tips">
+          <li>Everything &mdash; your inbox, domains, and Pro plan &mdash; lives under this code.</li>
+          <li>No email or password is stored. Keep this code safe if you plan to switch devices.</li>
+        </ul>
+
+        <div class="access-switch-row">
+          <button type="button" class="btn-text-link" id="access-go-restore-btn">Already have an access code?</button>
+          <button type="button" class="btn-text-link danger" id="access-logout-btn">Log out</button>
+        </div>
+      </div>
+
+      <div class="dialog-footer">
+        <button type="button" class="btn-charcoal-md access-done-full" id="access-done-btn">Open my inbox</button>
+      </div>
+    </div>
+
+    <!-- VIEW 2: Already Have an Access Code? (Sign In / Restore) -->
+    <form id="access-restore-view" class="dialog-panel" hidden>
+      <div class="dialog-header">
+        <div class="domain-picker-title-row">
+          <button type="button" class="dialog-back-btn" id="access-back-btn" aria-label="Back" hidden>
+            <svg class="dialog-back-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14.5 6.5L9 12l5.5 5.5"/>
+            </svg>
+          </button>
+          <div>
+            <h2 class="dialog-title">Already have an access code?</h2>
+            <p class="dialog-sub">Enter your code to restore your inbox and Pro plan on this device.</p>
+          </div>
+        </div>
+        <button type="button" class="dialog-close" id="access-restore-close-btn" aria-label="Close">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="dialog-body">
+        <div class="field-group">
+          <label for="access-code-input" class="field-label">Access Code</label>
+          <input
+            type="text"
+            id="access-code-input"
+            class="field-input field-input-mono"
+            maxlength="24"
+            autocomplete="off"
+            autocapitalize="off"
+            autocorrect="off"
+            spellcheck="false"
+            enterkeyhint="go"
+            placeholder="INBOFY-fSXKx6D9og"
+            required
+          >
+          <p class="field-error" id="access-restore-error" hidden></p>
+          <p class="field-hint">Format: <code>INBOFY-</code> followed by your 10-character key.</p>
+        </div>
+      </div>
+
+      <div class="dialog-footer">
+        <button type="button" class="btn-cream-md" id="access-restore-cancel-btn">Cancel</button>
+        <button type="submit" class="btn-charcoal-md">Access account</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Hidden Native bKash SDK Trigger Hook -->
+  <button type="button" id="bKash_button" hidden aria-hidden="true"></button>
+
+  <!-- Toast Region -->
+  <div class="toast-region" id="toast-region" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js?v=45"></script>
+</body>
+</html>

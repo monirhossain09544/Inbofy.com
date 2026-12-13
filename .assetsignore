@@ -1,0 +1,15 @@
+# Keep backend Worker code, configs, docs, and local secret files out of public static assets
+worker.js
+wrangler.jsonc
+wrangler.toml
+README.md
+LICENSE
+.gitignore
+.assetsignore
+.dev.vars
+.env
+.env.*
+.git
+.github
+.wrangler
+node_modules
